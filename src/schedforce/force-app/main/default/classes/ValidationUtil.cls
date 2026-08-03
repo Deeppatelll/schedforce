@@ -1,0 +1,9 @@
+public class ValidationUtil {
+    public static Boolean isBlank(String value) {
+        return String.isBlank(value);
+    }
+
+    public static Boolean isNotBlank(String value) {
+        return !isBlank(value);
+    }
+}
