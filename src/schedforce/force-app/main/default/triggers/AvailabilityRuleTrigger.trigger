@@ -7,7 +7,7 @@ trigger AvailabilityRuleTrigger on Availability_Rule__c (
     after delete,
     after undelete
 ) {
-    AvailabilityRuleTriggerHandler handler = new AvailabilityRuleTriggerHandler();
+    TRG_AvailabilityRuleTriggerHandler handler = new TRG_AvailabilityRuleTriggerHandler();
 
     if (Trigger.isBefore) {
         if (Trigger.isInsert) {

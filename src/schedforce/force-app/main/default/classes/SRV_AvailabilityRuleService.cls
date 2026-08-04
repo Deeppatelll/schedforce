@@ -1,4 +1,4 @@
-public with sharing class AvailabilityRuleService {
+public with sharing class SRV_AvailabilityRuleService {
     public static void validate(List<Availability_Rule__c> records, Map<Id, Availability_Rule__c> oldMap) {
         // TODO: Implement validation.
     }

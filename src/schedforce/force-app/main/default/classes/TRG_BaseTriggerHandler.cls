@@ -1,5 +1,5 @@
 /** Enterprise trigger base class. */
-public virtual class BaseTriggerHandler {
+public virtual class TRG_BaseTriggerHandler {
     public virtual void beforeInsert() {
     }
 

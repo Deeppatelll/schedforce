@@ -1,4 +1,4 @@
-public class StringUtil {
+public class UTIL_StringUtil {
     public static String capitalizeFirstLetter(String value) {
         if (String.isBlank(value)) {
             return value;

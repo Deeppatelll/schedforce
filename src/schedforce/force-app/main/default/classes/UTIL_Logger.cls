@@ -1,4 +1,4 @@
-public class Logger {
+public class UTIL_Logger {
     public static void info(String message) {
         System.debug('[INFO] ' + message);
     }

@@ -7,7 +7,7 @@ trigger BookingLinkTrigger on Booking_Link__c (
     after delete,
     after undelete
 ) {
-    BookingLinkTriggerHandler handler = new BookingLinkTriggerHandler();
+    TRG_BookingLinkTriggerHandler handler = new TRG_BookingLinkTriggerHandler();
 
     if (Trigger.isBefore) {
         if (Trigger.isInsert) {

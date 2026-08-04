@@ -1,4 +1,4 @@
-public class ValidationUtil {
+public class UTIL_ValidationUtil {
     public static Boolean isBlank(String value) {
         return String.isBlank(value);
     }

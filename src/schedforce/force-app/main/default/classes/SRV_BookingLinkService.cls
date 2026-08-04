@@ -1,4 +1,4 @@
-public with sharing class BookingLinkService {
+public with sharing class SRV_BookingLinkService {
     public static void validate(List<Booking_Link__c> records, Map<Id, Booking_Link__c> oldMap) {
         // TODO: Implement validation.
     }

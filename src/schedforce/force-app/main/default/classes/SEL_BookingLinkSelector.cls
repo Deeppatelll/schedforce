@@ -1,4 +1,4 @@
-public with sharing class BookingLinkSelector {
+public with sharing class SEL_BookingLinkSelector {
     public static Booking_Link__c getById(Id recordId) {
         return [SELECT Id, Name, Active__c FROM Booking_Link__c WHERE Id = :recordId LIMIT 1];
     }

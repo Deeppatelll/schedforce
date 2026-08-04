@@ -1,4 +1,4 @@
-public class TimeUtil {
+public class UTIL_TimeUtil {
     public static Integer compareTime(Time firstTime, Time secondTime) {
         if (firstTime == secondTime) {
             return 0;

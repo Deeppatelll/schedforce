@@ -1,4 +1,4 @@
-public with sharing class MeetingTypeSelector {
+public with sharing class SEL_MeetingTypeSelector {
     public static Meeting_Type__c getById(Id recordId) {
         return [SELECT Id, Name, Active__c FROM Meeting_Type__c WHERE Id = :recordId LIMIT 1];
     }

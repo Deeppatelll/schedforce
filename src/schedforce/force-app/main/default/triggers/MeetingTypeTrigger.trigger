@@ -7,7 +7,7 @@ trigger MeetingTypeTrigger on Meeting_Type__c (
     after delete,
     after undelete
 ) {
-    MeetingTypeTriggerHandler handler = new MeetingTypeTriggerHandler();
+    TRG_MeetingTypeTriggerHandler handler = new TRG_MeetingTypeTriggerHandler();
 
     if (Trigger.isBefore) {
         if (Trigger.isInsert) {

@@ -1,4 +1,4 @@
-public with sharing class AvailabilityRuleSelector {
+public with sharing class SEL_AvailabilityRuleSelector {
     public static Availability_Rule__c getById(Id recordId) {
         return [SELECT Id, Name, Active__c FROM Availability_Rule__c WHERE Id = :recordId LIMIT 1];
     }

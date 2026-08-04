@@ -1,4 +1,4 @@
-public class DateUtil {
+public class UTIL_DateUtil {
     public static Boolean isToday(Date value) {
         return value == Date.today();
     }
